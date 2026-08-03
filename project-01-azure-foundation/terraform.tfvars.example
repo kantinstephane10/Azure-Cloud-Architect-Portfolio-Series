@@ -1,0 +1,4 @@
+location             = "Central US"
+resource_group_name  = "rg-contoso-prod"
+storage_account_name = "stcontosoprod001"
+alert_email_address  = "you@example.com"
